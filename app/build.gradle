@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.morshed.pdfreader'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.morshed.pdfreader.editor'
+        minSdk 21
+        targetSdk 34
+        versionCode 5
+        versionName '2.0'
+    }
+}
